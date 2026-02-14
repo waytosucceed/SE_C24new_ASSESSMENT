@@ -1,0 +1,339 @@
+{
+  "heading": "Math_Assess_SE6M3",
+  "topics": [
+    {
+      "heading": "ASSESSMENT",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Four friends ran different distances during a morning jog:<ul><li>Ava ran 2.75 km</li><li>Leo ran 2.70 km</li><li>Mia ran 2.705 km</li><li>Noah ran 2.57 km</li></ul>Who ran the farthest?",
+    "options": [
+      { "text": "Leo" },
+      { "text": "Ava" },
+      { "text": "Mia" },
+      { "text": "Noah" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the total number of decimal places in:<br>0.00204 × 0.00551?",
+    "input": [
+            { "operand": "" }
+          ],
+    "answer": ["10"]
+  },
+  {
+    "questionNo": 3,
+    "question": "Which statement is true?",
+    "options": [
+      { "text": "0.5 + 0.25 = 7.5" },
+      { "text": "0.3 × 0.2 = 0.6" },
+      { "text": "0.8 ÷ 10 = 8" },
+      { "text": "0.07 has a greater hundredths digit than 0.7" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "Pitcher A weighs 0.85 kg when empty. Pitcher B weighs twice as much as Pitcher A. When both are filled with water, the total weight is 6.8 kg. What is the combined weight of the water in both pitchers?",
+    "options": [
+      { "text": "3.4 kg" },
+      { "text": "4.25 kg" },
+      { "text": "2.85 kg" },
+      { "text": "5.95 kg" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "A bottle contains 1.2 L of milk. Each cup holds 150 mL.<br> How many full cups can be filled?<br><i>(Hint: 1 L = 1000 mL)</i>",
+    "options": [
+      { "text": "6" },
+      { "text": "7" },
+      { "text": "8" },
+      { "text": "9" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Part of a number line is shown below:<br><img width='40%' src='./assests/images/1.png'><br>What decimal does the arrow point to?",
+    "options": [
+      { "text": "0.25" },
+      { "text": "0.175" },
+      { "text": "0.1875" },
+      { "text": "0.1857" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "A laptop is on sale with a 12.5% discount. What fraction and decimal of the original price does the buyer pay?<br><br>",
+    "options": [
+      { "text": "<sup>7</sup>&frasl;<sub>8</sub> and 0.875" },
+      { "text": "<sup>1</sup>&frasl;<sub>8</sub> and 0.125" },
+      { "text": "<sup>3</sup>&frasl;<sub>4</sub> and 0.75" },
+      { "text": "<sup>6</sup>&frasl;<sub>8</sub> and 0.75" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Alina, Zayd, and Nico each ate part of the same chocolate bar:<ul><li>Alina ate 0.625 of the bar</li><li>Zayd ate 5/8 of the bar</li><li>Nico ate 62% of the bar</li></ul><b>Statement 1:</b> Alina ate more than Nico.<br><b>Statement 2:</b> Zayd and Alina ate the same amount.<br><b>Statement 3:</b> Nico ate the least among the three.",
+    "options": [
+      { "text": "Statements 1 and 2 are correct" },
+      { "text": "Statements 1 and 3 are correct" },
+      { "text": "Only statement 3 is correct" },
+      { "text": "All three statements are correct" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "Which of the following show equivalent values?<br><br>",
+    "options": [
+      { "text": "0.875 = <sup>7</sup>&frasl;<sub>8</sub> = 8.75%" },
+      { "text": "0.5 = <sup>2</sup>&frasl;<sub>3</sub> = 66%" },
+      { "text": "0.4 = <sup>3</sup>&frasl;<sub>8</sub> = 40%" },
+      { "text": "0.6 = <sup>3</sup>&frasl;<sub>5</sub> = 60%" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "Sania rounded 75,950 to the nearest hundred.<br>Zayn rounded the same number to the nearest thousand.<br>What is the difference between their answers?",
+    "options": [
+      { "text": "0" },
+      { "text": "100" },
+      { "text": "200" },
+      { "text": "300" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "A restaurant bill was $550 before tip. A 20% tip was added. The total amount was split equally between 3 friends.<br>How much did each friend pay?",
+    "options": [
+      { "text": "$200" },
+      { "text": "$220" },
+      { "text": "$240" },
+      { "text": "$230" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "A bike costs $124.80. Niko says a 12% discount is about $14.98, but Zara says it’s $14.97<br>Who is correct when rounded to the nearest hundredth?",
+    "options": [
+      { "text": "Niko" },
+      { "text": "Zara" },
+      { "text": "Both" },
+      { "text": "Neither" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": "Lyla had 2,935 marbles in her collection. She gave away 854 marbles to her friends. How many marbles does she have now? Choose the better estimate.",
+    "options": [
+      { "text": "2,000" },
+      { "text": "2,100" },
+      { "text": "900" },
+      { "text": "2,200" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "A photocopier has to print 4,752 pages. Each toner cartridge prints about 6 pages.<br>Estimate how many cartridges are needed (Use compatible number).",
+    "options": [
+      { "text": "900" },
+      { "text": "800" },
+      { "text": "700" },
+      { "text": "1,000" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "A bakery uses a sack of flour that weighs 20,000 g to make 160 loaves of bread.<br>They plan to bake 1,280 loaves for a festival. However, they can only carry a total of 160 kg of flour in their delivery van.<br>Can they carry enough flour to bake all 1,280 loaves?<br><i>(Hint: 1 Kg = 1000 g)</i>",
+    "options": [
+      { "text": "Yes, because the flour needed will be less than 160 kg" },
+      { "text": "No, because the flour needed will be more than 160 kg" },
+      { "text": "No, because they can’t bake that many loaves" },
+      { "text": "Yes, because the flour needed is exactly 160 kg" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 16,
+    "question": "Two pumps are used to drain water from a flooded basement.<br>Pump A removes 2,400 liters in 8 minutes.<br>Pump B removes 3,600,000 mL in 15 minutes.<br>Some workers believe Pump A is more efficient because it finishes faster. Are they correct?",
+    "options": [
+      { "text": "Yes, Pump A finishes faster" },
+      { "text": "No, Pump B removes more water" },
+      { "text": "Both are same" },
+      { "text": "None of these" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 17,
+    "question": "If the sum of two numbers is 50, and their ratio is 7:3, what is the smaller number?",
+    "options": [
+      { "text": "15" },
+      { "text": "20" },
+      { "text": "25" },
+      { "text": "30" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": "Solve for x if the ratio of x:(x+3) = 2:5",
+    "options": [
+      { "text": "1" },
+      { "text": "3" },
+      { "text": "2" },
+      { "text": "7" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 19,
+    "question": "Do the numbers 3, 7, and 12 form a continued proportion?",
+    "options": [
+      { "text": "Insufficient information" },
+      { "text": "Yes" },
+      { "text": "No" },
+      { "text": "None of the above" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": "If you drive 150 miles in 3 hours. At this rate, how far would you travel in 7 hours?",
+    "options": [
+      { "text": "300 miles" },
+      { "text": "230 miles" },
+      { "text": "350 miles" },
+      { "text": "430 miles" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": "Find the fourth proportional to 0.5, 1.5, 2.5",
+    "options": [
+      { "text": "3.5" },
+      { "text": "7.9" },
+      { "text": "2.5" },
+      { "text": "7.5" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 22,
+    "question": "Four cookies cost $7. At this rate, how much will 9 cookies cost?",
+    "options": [
+      { "text": "$15.75" },
+      { "text": "$6.2" },
+      { "text": "$14" },
+      { "text": "$21" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": "A tree casts a shadow of 8 meters. At the same time, a 1.5 meter tall person casts a shadow of 3 meters. How tall is the tree?",
+    "options": [
+      { "text": "2 meters" },
+      { "text": "4 meters" },
+      { "text": "6 meters" },
+      { "text": "8 meters" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 24,
+    "question": "A number is divided into two parts in the ratio 3:7. If the larger part exceeds the smaller part by 16, what is the number?",
+    "options": [
+      { "text": "40" },
+      { "text": "50" },
+      { "text": "64" },
+      { "text": "80" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": "The ratio of ages of a father and his son is 7:2. After 10 years, the ratio will become 9:4. What is the son's current age?",
+    "options": [
+      { "text": "14" },
+      { "text": "13" },
+      { "text": "10" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 26,
+    "question": "Find the missing alphabet.<BR><img width='30%' src='./assests/images/2.png'>",
+    "options": [
+      { "text": "H" },
+      { "text": "U" },
+      { "text": "V" },
+      { "text": "P" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 27,
+    "question": "Find the missing number if a certain rule is followed in all these figures.<BR><img width='40%' src='./assests/images/3.png'>",
+    "options": [
+      { "text": "42" },
+      { "text": "40" },
+      { "text": "38" },
+      { "text": "36" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 28,
+    "question": "Find the missing number in the third box.<BR><img width='40%' src='./assests/images/4.png'>",
+    "options": [
+      { "text": "59" },
+      { "text": "65" },
+      { "text": "70" },
+      { "text": "57" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 29,
+    "question": "What is in place of the question mark?<BR><img width='25%' src='./assests/images/5.png'>",
+    "options": [
+      { "text": "4" },
+      { "text": "6" },
+      { "text": "9" },
+      { "text": "10" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 30,
+    "question": "Find the missing number.<BR><img width='30%' src='./assests/images/6.png'>",
+    "options": [
+      { "text": "9" },
+      { "text": "11" },
+      { "text": "21" },
+      { "text": "13" }
+    ],
+    "answer": 1
+  }
+]
+
+
+    }
+  ]
+}
